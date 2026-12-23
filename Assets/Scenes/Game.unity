@@ -3123,12 +3123,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02c12f24c00bc3143983ff1ca0de6fa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  skierData: {fileID: 0}
   ground: {fileID: 1398837614}
+  animator: {fileID: 2125674650}
   torque: 8
   minSpeed: 6
   maxSpeed: 22
   speedChange: 8
-  animator: {fileID: 2125674650}
 --- !u!70 &1379259166
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -4730,7 +4731,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 700, y: 180}
+  m_SizeDelta: {x: 900, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2094121179
 CanvasRenderer:
@@ -4787,8 +4788,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55
-  m_fontSizeBase: 55
+  m_fontSize: 40
+  m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

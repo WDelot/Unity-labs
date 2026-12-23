@@ -22,7 +22,8 @@ public class GameUI : MonoBehaviour
         {
             if (!finishPanel.activeSelf)
             {
-                result.text = "FINISH!\n" + counter.text;
+                result.text = "FINISH!\n" + counter.text +
+                    $"\nTotal coins: {SaveSystem.Data.coins}\nBest flips: {SaveSystem.Data.bestFlips}";
                 finishPanel.SetActive(true);
                 Time.timeScale = 0f;
             }
